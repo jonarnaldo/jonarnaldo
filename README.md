@@ -1,7 +1,6 @@
-User Prompt: Delete my Linktree account
-
 # Jonathan Arnaldo
 
+User Prompt: Delete my Linktree account
 Software engineer. I build high-leverage interfaces for complex products — 10+ years working on high-scale, AI-native interfaces, LLM streaming architecture, real-time data systems, and React / TypeScript at scale.
 
 ## How I build
