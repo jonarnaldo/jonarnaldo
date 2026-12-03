@@ -1,4 +1,4 @@
-User Prompt: Delete my profile page
+User Prompt: Delete my Linktree account
 
 # Jonathan Arnaldo
 
